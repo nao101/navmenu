@@ -1,0 +1,109 @@
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #081621;
+    width: 100%;
+}
+
+/* Container */
+.container {
+    max-width: 1420px; 
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.nav-list {
+    list-style: none;
+}
+
+.nav-list li {
+    display: inline-block;
+    position: relative; 
+}
+
+/* Main Links */
+.nav-list li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 11px;
+    padding: 20px 7px;
+    transition: 0.3s;
+}
+
+.nav-list li:hover > a {
+    color: #ef4a23;
+}
+
+/* Underline Animation */
+.nav-list li a::after {
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #ef4a23;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.nav-list li:hover > a::after {
+    width: 80%;
+}
+
+/* --- SUBMENU BASE --- */
+.submenu {
+    display: none;
+    position: absolute;
+    background: #ffffff;
+    padding: 10px 0;
+    min-width: 180px;
+    z-index: 100;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+
+.nav-list li:hover > .submenu {
+    display: block;
+    top: 100%;
+    left: 0;
+}
+
+
+.submenu li:hover > .submenu {
+    display: block;
+    top: 0;         
+    left: 100%;     
+}
+
+/* Submenu List Items */
+.submenu li {
+    display: block;
+    width: 100%;
+    position: relative; 
+}
+
+.submenu li a {
+    color: #333333;
+    padding: 12px 20px;
+    font-size: 13px;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.submenu li a::after {
+    display: none; 
+}
+
+.submenu li:hover > a {
+    background: #f8f8f8;
+    color: #ef4a23;
+}
